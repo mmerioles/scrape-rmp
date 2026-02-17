@@ -24,4 +24,4 @@ First in the main.py, change `SCHOOL_ID` to your unique schools ID. You can find
 ```bash
 uv run main.py
 ```
-Running this script will genereate school_reviews.csv and school_professors.csv in the main directory
+Running this script will generate school_reviews.csv and school_professors.csv in the main directory
